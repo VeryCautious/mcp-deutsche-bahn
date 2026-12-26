@@ -1,0 +1,382 @@
+{
+ "itineraries": [
+  {
+   "startTime": "2026-12-26T10:52:00Z",
+   "endTime": "2026-12-26T11:27:00Z",
+   "transfers": 0,
+   "legs": [
+    {
+     "mode": "REGIONAL_RAIL",
+     "startTime": "2026-12-26T10:52:00Z",
+     "endTime": "2026-12-26T11:27:00Z",
+     "scheduledStartTime": "2026-12-26T10:52:00Z",
+     "scheduledEndTime": "2026-12-26T11:27:00Z",
+     "realTime": true,
+     "cancelled": false,
+     "displayName": "RE7 (17012)",
+     "routeShortName": "RE7",
+     "headsign": "Karlsruhe Hauptbahnhof",
+     "agencyName": "DB Regio AG Baden-Württemberg",
+     "from": {
+      "name": "Achern Bahnhof",
+      "scheduledTrack": "3",
+      "track": "3",
+      "cancelled": false
+     },
+     "to": {
+      "name": "Karlsruhe Hauptbahnhof",
+      "scheduledTrack": "10",
+      "track": "10",
+      "cancelled": false
+     }
+    }
+   ]
+  },
+  {
+   "startTime": "2026-12-26T11:17:00Z",
+   "endTime": "2026-12-26T11:50:00Z",
+   "transfers": 0,
+   "legs": [
+    {
+     "mode": "REGIONAL_RAIL",
+     "startTime": "2026-12-26T11:17:00Z",
+     "endTime": "2026-12-26T11:50:00Z",
+     "scheduledStartTime": "2026-12-26T11:17:00Z",
+     "scheduledEndTime": "2026-12-26T11:50:00Z",
+     "realTime": true,
+     "cancelled": false,
+     "displayName": "RE2 (4716)",
+     "routeShortName": "RE2",
+     "headsign": "Karlsruhe Hauptbahnhof",
+     "agencyName": "DB Regio AG Baden-Württemberg",
+     "from": {
+      "name": "Achern Bahnhof",
+      "scheduledTrack": "3",
+      "track": "2",
+      "cancelled": false
+     },
+     "to": {
+      "name": "Karlsruhe Hauptbahnhof",
+      "scheduledTrack": "1",
+      "track": "1",
+      "cancelled": false
+     }
+    }
+   ]
+  },
+  {
+   "startTime": "2026-12-26T11:23:00Z",
+   "endTime": "2026-12-26T12:10:00Z",
+   "transfers": 0,
+   "legs": [
+    {
+     "mode": "REGIONAL_RAIL",
+     "startTime": "2026-12-26T11:23:00Z",
+     "endTime": "2026-12-26T12:10:00Z",
+     "scheduledStartTime": "2026-12-26T11:23:00Z",
+     "scheduledEndTime": "2026-12-26T12:10:00Z",
+     "realTime": false,
+     "cancelled": false,
+     "displayName": "RB45 (15821)",
+     "routeShortName": "RB45",
+     "headsign": "Heilbronn Hauptbahnhof",
+     "agencyName": "DB Regio AG Mitte Region Hessen",
+     "from": {
+      "name": "Achern Bahnhof",
+      "scheduledTrack": "1",
+      "track": "1",
+      "cancelled": false
+     },
+     "to": {
+      "name": "Karlsruhe Hauptbahnhof",
+      "scheduledTrack": "11",
+      "track": "11",
+      "cancelled": false
+     }
+    }
+   ]
+  },
+  {
+   "startTime": "2026-12-26T11:23:00Z",
+   "endTime": "2026-12-26T11:59:00Z",
+   "transfers": 1,
+   "legs": [
+    {
+     "mode": "REGIONAL_RAIL",
+     "startTime": "2026-12-26T11:23:00Z",
+     "endTime": "2026-12-26T11:40:00Z",
+     "scheduledStartTime": "2026-12-26T11:23:00Z",
+     "scheduledEndTime": "2026-12-26T11:40:00Z",
+     "realTime": false,
+     "cancelled": false,
+     "displayName": "RB45 (15821)",
+     "routeShortName": "RB45",
+     "headsign": "Heilbronn Hauptbahnhof",
+     "agencyName": "DB Regio AG Mitte Region Hessen",
+     "from": {
+      "name": "Achern Bahnhof",
+      "scheduledTrack": "1",
+      "track": "1",
+      "cancelled": false
+     },
+     "to": {
+      "name": "Baden-Baden",
+      "scheduledTrack": "1",
+      "track": "1",
+      "cancelled": false
+     }
+    },
+    {
+     "mode": "WALK",
+     "startTime": "2026-12-26T11:40:00Z",
+     "endTime": "2026-12-26T11:42:00Z",
+     "scheduledStartTime": "2026-12-26T11:40:00Z",
+     "scheduledEndTime": "2026-12-26T11:42:00Z",
+     "realTime": false,
+     "cancelled": false,
+     "from": {
+      "name": "Baden-Baden",
+      "scheduledTrack": "1",
+      "track": "1",
+      "cancelled": false
+     },
+     "to": {
+      "name": "Baden-Baden",
+      "scheduledTrack": "4",
+      "track": "4"
+     }
+    },
+    {
+     "mode": "HIGHSPEED_RAIL",
+     "startTime": "2026-12-26T11:47:00Z",
+     "endTime": "2026-12-26T11:59:00Z",
+     "scheduledStartTime": "2026-12-26T11:47:00Z",
+     "scheduledEndTime": "2026-12-26T11:59:00Z",
+     "realTime": true,
+     "cancelled": false,
+     "displayName": "ICE 108",
+     "routeShortName": "43",
+     "headsign": "Hamburg-Altona",
+     "agencyName": "DB Fernverkehr AG",
+     "from": {
+      "name": "Baden-Baden",
+      "scheduledTrack": "4",
+      "track": "4",
+      "cancelled": false
+     },
+     "to": {
+      "name": "Karlsruhe Hauptbahnhof",
+      "scheduledTrack": "3",
+      "track": "3",
+      "cancelled": false
+     }
+    }
+   ]
+  },
+  {
+   "startTime": "2026-12-26T11:52:00Z",
+   "endTime": "2026-12-26T12:26:00Z",
+   "transfers": 0,
+   "legs": [
+    {
+     "mode": "REGIONAL_RAIL",
+     "startTime": "2026-12-26T11:52:00Z",
+     "endTime": "2026-12-26T12:26:00Z",
+     "scheduledStartTime": "2026-12-26T11:52:00Z",
+     "scheduledEndTime": "2026-12-26T12:26:00Z",
+     "realTime": true,
+     "cancelled": false,
+     "displayName": "RE7 (17014)",
+     "routeShortName": "RE7",
+     "headsign": "Karlsruhe Hauptbahnhof",
+     "agencyName": "DB Regio AG Baden-Württemberg",
+     "from": {
+      "name": "Achern Bahnhof",
+      "scheduledTrack": "3",
+      "track": "3",
+      "cancelled": false
+     },
+     "to": {
+      "name": "Karlsruhe Hauptbahnhof",
+      "scheduledTrack": "10",
+      "track": "10",
+      "cancelled": false
+     }
+    }
+   ]
+  },
+  {
+   "startTime": "2026-12-26T12:17:00Z",
+   "endTime": "2026-12-26T12:50:00Z",
+   "transfers": 0,
+   "legs": [
+    {
+     "mode": "REGIONAL_RAIL",
+     "startTime": "2026-12-26T12:17:00Z",
+     "endTime": "2026-12-26T12:50:00Z",
+     "scheduledStartTime": "2026-12-26T12:17:00Z",
+     "scheduledEndTime": "2026-12-26T12:50:00Z",
+     "realTime": true,
+     "cancelled": false,
+     "displayName": "RE2 (4718)",
+     "routeShortName": "RE2",
+     "headsign": "Karlsruhe Hauptbahnhof",
+     "agencyName": "DB Regio AG Baden-Württemberg",
+     "from": {
+      "name": "Achern Bahnhof",
+      "scheduledTrack": "3",
+      "track": "3",
+      "cancelled": false
+     },
+     "to": {
+      "name": "Karlsruhe Hauptbahnhof",
+      "scheduledTrack": "7",
+      "track": "7",
+      "cancelled": false
+     }
+    }
+   ]
+  },
+  {
+   "startTime": "2026-12-26T12:23:00Z",
+   "endTime": "2026-12-26T13:10:00Z",
+   "transfers": 0,
+   "legs": [
+    {
+     "mode": "REGIONAL_RAIL",
+     "startTime": "2026-12-26T12:23:00Z",
+     "endTime": "2026-12-26T13:10:00Z",
+     "scheduledStartTime": "2026-12-26T12:23:00Z",
+     "scheduledEndTime": "2026-12-26T13:10:00Z",
+     "realTime": true,
+     "cancelled": false,
+     "displayName": "RB45 (15823)",
+     "routeShortName": "RB45",
+     "headsign": "Heilbronn Hauptbahnhof",
+     "agencyName": "DB Regio AG Mitte Region Hessen",
+     "from": {
+      "name": "Achern Bahnhof",
+      "scheduledTrack": "1",
+      "track": "1",
+      "cancelled": false
+     },
+     "to": {
+      "name": "Karlsruhe Hauptbahnhof",
+      "scheduledTrack": "11",
+      "track": "11",
+      "cancelled": false
+     }
+    }
+   ]
+  },
+  {
+   "startTime": "2026-12-26T12:23:00Z",
+   "endTime": "2026-12-26T12:58:00Z",
+   "transfers": 1,
+   "legs": [
+    {
+     "mode": "REGIONAL_RAIL",
+     "startTime": "2026-12-26T12:23:00Z",
+     "endTime": "2026-12-26T12:40:00Z",
+     "scheduledStartTime": "2026-12-26T12:23:00Z",
+     "scheduledEndTime": "2026-12-26T12:40:00Z",
+     "realTime": true,
+     "cancelled": false,
+     "displayName": "RB45 (15823)",
+     "routeShortName": "RB45",
+     "headsign": "Heilbronn Hauptbahnhof",
+     "agencyName": "DB Regio AG Mitte Region Hessen",
+     "from": {
+      "name": "Achern Bahnhof",
+      "scheduledTrack": "1",
+      "track": "1",
+      "cancelled": false
+     },
+     "to": {
+      "name": "Baden-Baden",
+      "scheduledTrack": "1",
+      "track": "1",
+      "cancelled": false
+     }
+    },
+    {
+     "mode": "WALK",
+     "startTime": "2026-12-26T12:40:00Z",
+     "endTime": "2026-12-26T12:42:00Z",
+     "scheduledStartTime": "2026-12-26T12:40:00Z",
+     "scheduledEndTime": "2026-12-26T12:42:00Z",
+     "realTime": false,
+     "cancelled": false,
+     "from": {
+      "name": "Baden-Baden",
+      "scheduledTrack": "1",
+      "track": "1",
+      "cancelled": false
+     },
+     "to": {
+      "name": "Baden-Baden",
+      "scheduledTrack": "4",
+      "track": "4"
+     }
+    },
+    {
+     "mode": "HIGHSPEED_RAIL",
+     "startTime": "2026-12-26T12:45:00Z",
+     "endTime": "2026-12-26T12:58:00Z",
+     "scheduledStartTime": "2026-12-26T12:45:00Z",
+     "scheduledEndTime": "2026-12-26T12:58:00Z",
+     "realTime": false,
+     "cancelled": false,
+     "displayName": "ICE 370",
+     "routeShortName": "12",
+     "headsign": "S+U Berlin Hauptbahnhof",
+     "agencyName": "DB Fernverkehr AG",
+     "from": {
+      "name": "Baden-Baden",
+      "scheduledTrack": "4",
+      "track": "4",
+      "cancelled": false
+     },
+     "to": {
+      "name": "Karlsruhe Hauptbahnhof",
+      "scheduledTrack": "3",
+      "track": "3",
+      "cancelled": false
+     }
+    }
+   ]
+  },
+  {
+   "startTime": "2026-12-26T12:52:00Z",
+   "endTime": "2026-12-26T13:26:00Z",
+   "transfers": 0,
+   "legs": [
+    {
+     "mode": "REGIONAL_RAIL",
+     "startTime": "2026-12-26T12:52:00Z",
+     "endTime": "2026-12-26T13:26:00Z",
+     "scheduledStartTime": "2026-12-26T12:52:00Z",
+     "scheduledEndTime": "2026-12-26T13:26:00Z",
+     "realTime": true,
+     "cancelled": false,
+     "displayName": "RE7 (17016)",
+     "routeShortName": "RE7",
+     "headsign": "Karlsruhe Hauptbahnhof",
+     "agencyName": "DB Regio AG Baden-Württemberg",
+     "from": {
+      "name": "Achern Bahnhof",
+      "scheduledTrack": "3",
+      "track": "3",
+      "cancelled": false
+     },
+     "to": {
+      "name": "Karlsruhe Hauptbahnhof",
+      "scheduledTrack": "10",
+      "track": "10",
+      "cancelled": false
+     }
+    }
+   ]
+  }
+ ]
+}

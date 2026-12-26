@@ -1,0 +1,194 @@
+[
+ {
+  "type": "STOP",
+  "id": "de-DELFI_de:08317:33013",
+  "name": "Achern",
+  "country": "DE",
+  "areas": [
+   {
+    "name": "Deutschland",
+    "default": false
+   },
+   {
+    "name": "Baden-Württemberg",
+    "default": false
+   },
+   {
+    "name": "Regierungsbezirk Freiburg",
+    "default": false
+   },
+   {
+    "name": "Ortenaukreis",
+    "default": false
+   },
+   {
+    "name": "VVG der Stadt Achern",
+    "default": false
+   },
+   {
+    "name": "Achern",
+    "default": true
+   },
+   {
+    "name": "Achern (Kernstadt)",
+    "default": false
+   }
+  ]
+ },
+ {
+  "type": "STOP",
+  "id": "de-DELFI_de:08317:41111",
+  "name": "Achern Stadt",
+  "country": "DE",
+  "areas": [
+   {
+    "name": "Deutschland",
+    "default": false
+   },
+   {
+    "name": "Baden-Württemberg",
+    "default": false
+   },
+   {
+    "name": "Regierungsbezirk Freiburg",
+    "default": false
+   },
+   {
+    "name": "Ortenaukreis",
+    "default": false
+   },
+   {
+    "name": "VVG der Stadt Achern",
+    "default": false
+   },
+   {
+    "name": "Achern",
+    "default": true
+   },
+   {
+    "name": "Achern (Kernstadt)",
+    "default": false
+   }
+  ]
+ },
+ {
+  "type": "STOP",
+  "id": "de-DELFI_de:03459:682",
+  "name": "Achmer",
+  "country": "DE",
+  "areas": [
+   {
+    "name": "Deutschland",
+    "default": false
+   },
+   {
+    "name": "Niedersachsen",
+    "default": false
+   },
+   {
+    "name": "Landkreis Osnabrück",
+    "default": false
+   },
+   {
+    "name": "Bramsche",
+    "default": true
+   },
+   {
+    "name": "Achmer",
+    "default": false
+   }
+  ]
+ },
+ {
+  "type": "STOP",
+  "id": "cn-china-railway_ACB",
+  "name": "Acheng",
+  "country": null,
+  "areas": [
+   {
+    "name": "Heilongjiang",
+    "default": false
+   },
+   {
+    "name": "Harbin",
+    "default": false
+   },
+   {
+    "name": "Acheng",
+    "default": true
+   }
+  ]
+ },
+ {
+  "type": "STOP",
+  "id": "de-DELFI_de:08317:33013",
+  "name": "Achern",
+  "country": "DE",
+  "areas": [
+   {
+    "name": "Deutschland",
+    "default": false
+   },
+   {
+    "name": "Baden-Württemberg",
+    "default": false
+   },
+   {
+    "name": "Regierungsbezirk Freiburg",
+    "default": false
+   },
+   {
+    "name": "Ortenaukreis",
+    "default": false
+   },
+   {
+    "name": "VVG der Stadt Achern",
+    "default": false
+   },
+   {
+    "name": "Achern",
+    "default": true
+   },
+   {
+    "name": "Achern (Kernstadt)",
+    "default": false
+   }
+  ]
+ },
+ {
+  "type": "STOP",
+  "id": "de-DELFI_de:08317:33013",
+  "name": "Achern Bahnhof",
+  "country": "DE",
+  "areas": [
+   {
+    "name": "Deutschland",
+    "default": false
+   },
+   {
+    "name": "Baden-Württemberg",
+    "default": false
+   },
+   {
+    "name": "Regierungsbezirk Freiburg",
+    "default": false
+   },
+   {
+    "name": "Ortenaukreis",
+    "default": false
+   },
+   {
+    "name": "VVG der Stadt Achern",
+    "default": false
+   },
+   {
+    "name": "Achern",
+    "default": true
+   },
+   {
+    "name": "Achern (Kernstadt)",
+    "default": false
+   }
+  ]
+ }
+]

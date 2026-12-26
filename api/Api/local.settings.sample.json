@@ -1,0 +1,15 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "dotnet-isolated",
+    "Seed__Project": "mcp-deutsche-bahn",
+    "Seed__Environment": "local",
+    "Seed__Features__Sso": "true",
+    "Seed__Features__Mcp": "true",
+    "Bahn__Zeitzone": "Europe/Berlin",
+    "Bahn__Kontakt": "",
+    "Auth__Mode": "Local",
+    "Auth__LocalUser__Roles__0": "Reisende"
+  }
+}

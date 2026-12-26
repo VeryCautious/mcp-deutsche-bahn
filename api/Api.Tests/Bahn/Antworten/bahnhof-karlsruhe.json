@@ -1,0 +1,194 @@
+[
+ {
+  "type": "STOP",
+  "id": "de-DELFI_de:08212:90",
+  "name": "Karlsruhe Hbf",
+  "country": "DE",
+  "areas": [
+   {
+    "name": "Deutschland",
+    "default": false
+   },
+   {
+    "name": "Baden-Württemberg",
+    "default": false
+   },
+   {
+    "name": "Regierungsbezirk Karlsruhe",
+    "default": false
+   },
+   {
+    "name": "Karlsruhe",
+    "default": true
+   },
+   {
+    "name": "Südweststadt",
+    "default": false
+   },
+   {
+    "name": "Südweststadt Östlicher Teil",
+    "default": false
+   }
+  ]
+ },
+ {
+  "type": "STOP",
+  "id": "de-DELFI_de:08212:801:4:2",
+  "name": "Karlsruhe-Durlach",
+  "country": "DE",
+  "areas": [
+   {
+    "name": "Deutschland",
+    "default": false
+   },
+   {
+    "name": "Baden-Württemberg",
+    "default": false
+   },
+   {
+    "name": "Regierungsbezirk Karlsruhe",
+    "default": false
+   },
+   {
+    "name": "Karlsruhe",
+    "default": true
+   },
+   {
+    "name": "Durlach",
+    "default": false
+   },
+   {
+    "name": "Alt-Durlach",
+    "default": false
+   }
+  ]
+ },
+ {
+  "type": "STOP",
+  "id": "de-KVV_Pde:08212:9",
+  "name": "Karlsruhe Weinweg",
+  "country": "DE",
+  "areas": [
+   {
+    "name": "Deutschland",
+    "default": false
+   },
+   {
+    "name": "Baden-Württemberg",
+    "default": false
+   },
+   {
+    "name": "Regierungsbezirk Karlsruhe",
+    "default": false
+   },
+   {
+    "name": "Karlsruhe",
+    "default": true
+   },
+   {
+    "name": "Rintheim",
+    "default": false
+   },
+   {
+    "name": "Alt-Rintheim",
+    "default": false
+   }
+  ]
+ },
+ {
+  "type": "STOP",
+  "id": "de-KVV_Pde:08212:51",
+  "name": "Karlsruhe Entenfang",
+  "country": "DE",
+  "areas": [
+   {
+    "name": "Deutschland",
+    "default": false
+   },
+   {
+    "name": "Baden-Württemberg",
+    "default": false
+   },
+   {
+    "name": "Regierungsbezirk Karlsruhe",
+    "default": false
+   },
+   {
+    "name": "Karlsruhe",
+    "default": true
+   },
+   {
+    "name": "Mühlburg",
+    "default": false
+   },
+   {
+    "name": "Mühlburger Feld",
+    "default": false
+   }
+  ]
+ },
+ {
+  "type": "STOP",
+  "id": "de-DELFI_de:08212:6017",
+  "name": "Karlsruhe West",
+  "country": "DE",
+  "areas": [
+   {
+    "name": "Deutschland",
+    "default": false
+   },
+   {
+    "name": "Baden-Württemberg",
+    "default": false
+   },
+   {
+    "name": "Regierungsbezirk Karlsruhe",
+    "default": false
+   },
+   {
+    "name": "Karlsruhe",
+    "default": true
+   },
+   {
+    "name": "Grünwinkel",
+    "default": false
+   },
+   {
+    "name": "Alt-Grünwinkel",
+    "default": false
+   }
+  ]
+ },
+ {
+  "type": "STOP",
+  "id": "de-amarillo-bw_de:08212:1002",
+  "name": "Karlsruhe, Kronenplatz",
+  "country": "DE",
+  "areas": [
+   {
+    "name": "Deutschland",
+    "default": false
+   },
+   {
+    "name": "Baden-Württemberg",
+    "default": false
+   },
+   {
+    "name": "Regierungsbezirk Karlsruhe",
+    "default": false
+   },
+   {
+    "name": "Karlsruhe",
+    "default": true
+   },
+   {
+    "name": "Innenstadt-Ost",
+    "default": false
+   },
+   {
+    "name": "Innenstadt-Ost Südwestlicher Teil",
+    "default": false
+   }
+  ]
+ }
+]
