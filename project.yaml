@@ -121,7 +121,7 @@ monitoring:
   # Monatsbudget der Resource Group in der Abrechnungswährung: ein Betrag für jede Umgebung oder je
   # Umgebung, z. B. { dev: 5, prod: 20 }. Warnt bei 80 % und wenn die Prognose den Betrag übersteigt,
   # schaltet aber nichts ab. Knapp ansetzen, damit ein Ausreißer auffällt. 0: kein Budget.
-  budget: 5
+  budget: 1
   # Alarme zu Exceptions und Tageslimit kommen einmal am Tag. Nur für eine kritische App, bei der jemand
   # sofort handelt, true: dann alle 15 Minuten, mit einer Alarmregel mehr. Auch je Umgebung: { prod: true }.
   critical: false
